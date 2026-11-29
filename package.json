@@ -1,13 +1,15 @@
 {
-  "name": "huma",
+  "name": "simple js app",
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "main":"src/app.js",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test":"bash src/test.sh"
   },
   "dependencies": {
     "react": "^19.2.8",

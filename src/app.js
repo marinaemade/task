@@ -1,14 +1,13 @@
+
+import { fileURLToPath } from "node:url";
+
 function greet(name) {
-
   return `Hello, ${name}!`;
-
 }
 
-export default greet; // Ensure function is exportable
-// If run directly, print output (useful for debugging)
+export default greet;
 
-if (require.main === module) {
-
+// Print output when this file is executed directly
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
   console.log(greet("World"));
-
 }

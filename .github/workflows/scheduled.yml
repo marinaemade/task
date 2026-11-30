@@ -3,7 +3,7 @@ on:
     - cron: "0 9 1 * *"
 
 jobs:
-  monthlyly-tasks:
+  monthly-tasks:
     runs-on: ubuntu-latest
     steps:
       - name: Print message
